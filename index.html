@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<!DOCTYPE html>
+<html lang="zh-Hant">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🇹🇼 疫情後來台旅客統計與分析報告：日韓越市場</title>
+
+    <script src="https://code.highcharts.com/highcharts.js"></script>
+    <script src="https://code.highcharts.com/modules/exporting.js"></script>
+    <script src="https://code.highcharts.com/modules/export-data.js"></script>
+    <script src="https://code.highcharts.com/modules/accessibility.js"></script>
+    <script src="https://code.highcharts.com/highcharts-more.js"></script>
+
+    <style>
+        /* 基礎樣式 */
+        body {
+            font-family: '微軟正黑體', 'Microsoft JhengHei', Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: #f4f6f9;
+            color: #333;
+            line-height: 1.8;
+        }
+
+        /* 內容容器 */
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background-color: #fff;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15); /* 更明顯的陰影 */
+        }
+
+        /* 圖表容器 */
+        .highcharts-figure {
+            margin: 1em auto;
+            border: 1px solid #e0e0e0;
+            padding: 15px;
+            border-radius: 8px;
+            background-color: #fcfcfc;
+        }
+
+        /* 報導標題 */
+        .report-header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .report-header h1 {
+            color: #005A9C;
+            font-size: 28px;
+            margin-bottom: 5px;
+        }
+
+        .report-header h2 {
+            color: #7f8c8d;
+            font-size: 16px;
+            font-weight: normal;
+        }
+
+        /* 報導內容樣式 */
+        .report-content h3 {
+            color: #2c3e50;
+            border-bottom: 2px solid #005A9C;
+            padding-bottom: 5px;
+            margin-top: 25px;
+        }
+
+        .report-content p {
+            text-align: justify;
+            margin-bottom: 15px;
+        }
+
+        /* 表格樣式 */
+        .report-content table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+
+        .report-content th, .report-content td {
+            border: 1px solid #ddd;
+            padding: 10px;
+            text-align: left;
+        }
+
+        .report-content th {
+            background-color: #005A9C;
+            color: white;
+            text-align: center;
+        }
+
+        .report-content tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <div class="report-header">
+            <h1>觀光市場復甦觀察：日韓越三國來台旅客分析報告</h1>
+            <h2>【發布於 2025 年 12 月】</h2>
+        </div>
+
+        <figure class="highcharts-figure">
+            <div id="container"></div>
+            <p class="highcharts-description">
+                此堆疊柱狀圖追蹤了疫情後，日本、韓國和越南三國來台旅客數量的復甦情況。堆疊方式有助於分析各國貢獻的總量及市場佔比。
+            </p>
+        </figure>
+
+        <div class="report-content">
+            
+            <h3>一、 數據分析總覽：疫後V型反轉明顯</h3>
+            <p>
+                隨著全球邊境管制逐步放寬，臺灣的觀光市場正迎來強勁的復甦浪潮。在眾多國際客源國中，鄰近的東北亞（日本、韓國）和具備新興市場潛力的東南亞（越南），成為臺灣觀光復甦的關鍵動力。
+                根據上方的統計圖表（2022下半年至2025上半年預估），三國來台旅客總數呈現顯著的V型反彈。
+            </p>
+            <ul>
+                <li><strong>復甦初期 (2022 H2 - 2023 H1)：</strong> 由於旅遊限制剛解除，旅客數從低點緩慢爬升。此階段以韓國和越南表現相對積極，主要受惠於短程航線復飛和免簽政策的推動。</li>
+                <li><strong>強勁成長期 (2023 H2 - 2024 H2)：</strong> 隨著航班運力大幅恢復，以及全球報復性旅遊的需求釋放，三國旅客數量均達到疫情前約 70% 至 90% 的水準。日本旅客雖然復甦相對緩慢，但在 2024 年開始加速追趕。</li>
+            </ul>
+
+            <h3>二、 各國市場表現與動能分析</h3>
+            <p>
+                從數據上觀察，各個市場的復甦模式與潛力略有不同，這要求觀光單位採取分眾策略。
+            </p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>國家</th>
+                        <th>核心貢獻</th>
+                        <th>市場動能</th>
+                        <th>挑戰與機會</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>韓國 🇰🇷</strong></td>
+                        <td>穩定的市場基盤與航線密度。</td>
+                        <td>**持續領先**。韓國旅客對臺灣文化、美食接受度高，且廉航競爭激烈，推升了來台意願。</td>
+                        <td>需開發更多深度旅遊產品以維持新鮮感。</td>
+                    </tr>
+                    <tr>
+                        <td><strong>越南 🇻🇳</strong></td>
+                        <td>新興市場的潛力與年輕族群。</td>
+                        <td>**成長最快**。受惠於商務交流和家庭探親需求，以及臺灣對新南向市場的持續耕耘。</td>
+                        <td>旅遊基礎設施和語言服務需進一步提升。</td>
+                    </tr>
+                    <tr>
+                        <td><strong>日本 🇯🇵</strong></td>
+                        <td>高消費能力與高品質旅遊需求。</td>
+                        <td>**緩慢但穩健**。日本市場對疫情風險相對保守，復甦速度慢於其他兩國，但消費貢獻度極高。</td>
+                        <td>應針對日本銀髮族和高端客群設計主題行程。</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h3>三、 展望與建議</h3>
+            <p>
+                預計到 <strong>2025 年上半年</strong>，日、韓、越三國來台旅客總數將有望<strong>全面超越疫情前</strong>的單一國家紀錄，顯示臺灣在亞洲旅遊市場的強勁競爭力。
+                觀光產業應抓住此一動能：
+            </p>
+            <ol>
+                <li><strong>分眾行銷：</strong> 針對韓國年輕族群推廣時尚打卡點；針對越南客群優化簽證與接待流程；針對日本市場強調安全、深度體驗與文化差異。</li>
+                <li><strong>優化接待能力：</strong> 尤其針對東南亞市場，加強多語言導覽、清真認證餐飲等服務。</li>
+                <li><strong>區域觀光合作：</strong> 鼓勵日韓旅客將臺灣作為**多國旅遊行程**（例如：日-台-韓）的中繼站，進一步鞏固區域觀光樞紐地位。</li>
+            </ol>
+        </div>
+        
+        <p style="text-align: center; margin-top: 40px; font-size: 13px; color: #95a5a6;">*** 此份報告與數據為模擬範例，實際觀光統計數據請以政府官方發布為準。 ***</p>
+
+    </div>
+
+    <script>
+        Highcharts.chart('container', {
+            chart: {
+                type: 'column',
+                backgroundColor: '#ffffff',
+                zoomType: 'y'
+            },
+
+            title: {
+                text: '🚀 2022H2-2025H1 臺灣觀光市場復甦：日韓越旅客統計',
+                align: 'center',
+                style: {
+                    color: '#005A9C',
+                    fontSize: '20px', /* 稍微縮小以配合報導排版 */
+                    fontWeight: 'bold'
+                }
+            },
+
+            subtitle: {
+                text: '數據模擬，單位：千人 (H1=上半年, H2=下半年)',
+                align: 'center'
+            },
+
+            xAxis: {
+                categories: ['2022 H2', '2023 H1', '2023 H2', '2024 H1', '2024 H2', '2025 H1 (預估)'],
+                title: {
+                    text: '年度區間'
+                },
+                labels: {
+                    rotation: -45,
+                    style: { fontSize: '12px' }
+                },
+                crosshair: true
+            },
+
+            yAxis: {
+                min: 0,
+                title: {
+                    text: '來台旅客人數 (千人)'
+                },
+                labels: {
+                    formatter: function () {
+                        return Highcharts.numberFormat(this.value, 0, '.', ',') + ' K';
+                    }
+                },
+                stackLabels: {
+                    enabled: true,
+                    style: {
+                        fontWeight: 'bold',
+                        color: 'gray',
+                        textOutline: 'none'
+                    },
+                    formatter: function() {
+                        return '總計: ' + Highcharts.numberFormat(this.total, 0, '.', ',') + 'K';
+                    }
+                }
+            },
+
+            legend: {
+                align: 'center',
+                verticalAlign: 'bottom',
+                layout: 'horizontal'
+            },
+
+            tooltip: {
+                headerFormat: '<b>{point.x}</b><br/>',
+                pointFormat: '<span style="color:{series.color}">●</span> {series.name}: <b>{point.y:,.0f} K</b><br/>',
+                footerFormat: '總計: <b>{point.stackTotal:,.0f} K</b>',
+                shared: true,
+                useHTML: true
+            },
+
+            plotOptions: {
+                column: {
+                    stacking: 'normal',
+                    dataLabels: {
+                        enabled: true,
+                        color: 'white',
+                        format: '{point.y:,.0f}',
+                        style: { textOutline: 'none', fontWeight: 'bold' }
+                    },
+                    borderRadius: 3
+                }
+            },
+
+            series: [{
+                name: '🇯🇵 日本',
+                data: [50, 150, 300, 450, 500, 520],
+                color: '#E4002B' 
+            }, {
+                name: '🇰🇷 韓國',
+                data: [100, 300, 450, 550, 600, 650],
+                color: '#0050A4'
+            }, {
+                name: '🇻🇳 越南',
+                data: [80, 200, 350, 400, 450, 500],
+                color: '#DA291C' 
+            }],
+            
+            credits: {
+                enabled: false
+            }
+        });
+    </script>
+
+</body>
+
+</html>
